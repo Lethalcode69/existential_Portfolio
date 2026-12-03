@@ -1,0 +1,5 @@
+# https://existential.design/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://existential.design/sitemap.xml
