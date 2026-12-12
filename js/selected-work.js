@@ -239,6 +239,21 @@ const CASE_HEROES={
    {val:'Structure',label:'Rework information architecture and flow'},
    {val:'Activate',label:'Make the next step easier to understand'}
   ]
+ },
+ 'web-x':{
+  titleId:'webx-case-title',eyebrow:'Web3 Community · Product Design · UX Case Study',
+  title:'Web',accent:'-X.',inline:true,
+  lede:'Decentralized Events & Funding Powered by Community Trust.',
+  sub:'A Web3 community platform concept exploring how NFT-based event access, reputation-driven participation and community-supported project funding can come together in one connected ecosystem.',
+  tags:['Product Design','Web3','UX Research','UX Strategy','Community Platform'],
+  primaryRef:'sw-x-1',primaryAlt:'Web-X mobile screens for Mind Network task participation, Explore discovery and Profile reputation score',
+  secondaryRef:'sw-x-2',secondaryAlt:'Web-X mobile screens for Community Leaderboard, Upcoming Events and Identity onboarding',
+  capLeft:'Web-X · Mobile MVP interface',capRight:'Concept / MVP design direction',
+  stats:[
+   {val:'4 Modules',label:'Explore, Events, Community and Profile'},
+   {val:'5 Phases',label:'Market Analysis, Define, Ideate, UX Strategy and Design (MVP)'},
+   {val:'3 NFT Tiers',label:'Basic, Rare and Legendary reputation-linked recognition'}
+  ]
  }
 };
 function renderCaseHero(slot){
@@ -334,7 +349,7 @@ function attachHeroFx(kc,key,sc){
  };
 }
 
-const DEFS=[['kinetic','kinetic-case'],['lms','lms-case'],['ai-insurance','ai-insurance-case'],['asuretify','asuretify-case'],['brand','brand-case']];
+const DEFS=[['kinetic','kinetic-case'],['lms','lms-case'],['ai-insurance','ai-insurance-case'],['asuretify','asuretify-case'],['web-x','web-x-case'],['brand','brand-case']];
 const ITEMS='.section-head,.problem,.phase,.feature-row,.role-grid>div,.impact-number,.impact-note,.callout,.kc-hero-copy,.hero-art,.kc-band,.bs-hcopy>*,.bs-hero-mark,.next-step .kc-in>*,.copy,.feature-list,.visual,.bs-rv';
 const cases={};let cur=null;
 function build(key,id){
